@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "The cost of primality assurance in RSA prime generation: code and data"
+authors:
+  - family-names: Armein
+    given-names: Alvin
+    affiliation: "Department of Computer Science, Universitas Sumatera Utara, Medan, Indonesia"
+    email: alvinarmein@usu.ac.id
+license: MIT
+date-released: 2026-12-22
+keywords:
+  - primality testing
+  - Miller-Rabin
+  - RSA key generation
+  - FIPS 186-5
+  - performance benchmarking

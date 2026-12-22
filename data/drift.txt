@@ -1,0 +1,2 @@
+drift reference (fixed 1024-bit modexp): median 0.2622 ms, p05 0.2509, p95 0.4099, spread 60.6%
+sink=-15522
